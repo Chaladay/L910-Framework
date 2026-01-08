@@ -1,0 +1,11 @@
+{
+  "name": "l910-framework",
+  "version": "1.0.0",
+  "description": "Minimal Node.js framework (Express-like)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Team",
+  "license": "ISC"
+}
